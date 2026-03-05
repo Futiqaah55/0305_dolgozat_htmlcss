@@ -1,0 +1,22 @@
+body{
+    background-color: #FFE4B5;
+}
+
+h1{
+    text-align: center;
+}
+
+.középre{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: solid black 1px;
+}
+
+span{
+    font-weight: bold;
+}
+
+.para{
+    
+}
