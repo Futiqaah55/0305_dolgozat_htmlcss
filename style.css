@@ -1,9 +1,13 @@
 body{
-    background-color: #FFE4B5;
+    background-color: #FFE4B5; 
 }
 
 h1{
     text-align: center;
+}
+
+p{
+    margin-right: 14%;
 }
 
 .középre{
@@ -13,10 +17,43 @@ h1{
     border: solid black 1px;
 }
 
-span{
+.bold{
     font-weight: bold;
 }
 
 .para{
-    
+    margin-right: 17%;
+    padding: left;
+}
+
+.cim{
+    text-align: center;
+    position: relative;
+}
+
+.cim::after{
+    content: "";
+    display: block;
+    width: 400px;
+    height: 2px;
+    background-color: black;
+    margin: 40px auto 0 auto;
+}
+
+.keret{
+    border: none;
+    width: 700px;
+    margin: auto;
+}
+
+.keret td{
+    border: none;
+}
+
+.kisebb{
+    margin-right: 25%;
+}
+
+.lefele{
+
 }
